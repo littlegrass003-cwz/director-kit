@@ -1,0 +1,4 @@
+interface:
+  display_name: "director-auto-editing"
+  short_description: "先看懂人物与情绪，再为口播、访谈、知识解说和故事分享设计剪辑、声画与封面"
+  default_prompt: "请用 $director-auto-editing 先告诉我原片、工作文件和最终交付的位置，再分析素材并给我内容与运营方案，列出 1–3 个带原片时间码的开头和剪辑建议，等我选定后再交付内容分析、快速搭建（可编辑外部草稿与封面）和剪映图文使用说明。"

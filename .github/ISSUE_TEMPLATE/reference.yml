@@ -1,0 +1,69 @@
+name: 素材投稿
+description: 分享公开作品链接、自己创作的示例或一段值得拆解的剪辑
+title: "[素材投稿] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **提交后所有人都能看到。** 一条投稿聚焦一个效果。第三方作品只贴公开原始页面，不上传他人视频、音乐或截图。自己有权公开的短片或图片可以拖进下方文本框。请先处理人脸、账号、聊天记录和地理位置等隐私。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 想一起研究什么
+      options:
+        - 开头、叙事与情绪
+        - 节奏、切点与留白
+        - 字幕、花字与排版
+        - 关键帧、镜头运动与转场
+        - 音乐情绪与音效落点
+        - 补镜与画面穿插
+        - 封面
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 素材来源
+      description: 公开原始页面链接、可公开的自制示例，或可复现的文字描述。请勿提交临时分享口令、私人网盘或带登录参数的网址。
+      placeholder: 请注明作品名与作者，多个链接每行一个。
+    validations:
+      required: true
+  - type: input
+    id: timecode
+    attributes:
+      label: 值得看的时间段或位置
+      placeholder: "例如 00:08–00:13，或封面右上角、整段"
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: 你注意到了什么
+      description: 可以分享喜欢的效果，也欢迎指出剪法失效的反例。
+      placeholder: 说到第二个数字时，镜头不动，数字和轻敲声同时进来。想验证是否更容易记住两个价格的差别。
+    validations:
+      required: true
+  - type: dropdown
+    id: permission
+    attributes:
+      label: 素材授权范围
+      options:
+        - 第三方公开链接，仅供查阅和讨论
+        - 原创或获授权素材，仅供本次公开讨论
+        - 原创或获授权素材，允许按下方许可再分发
+        - 仅提交自己的文字描述
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: 署名与许可说明
+      description: 如允许再分发，请给出权利人、许可名称或公开授权依据、署名方式和使用范围。未明确许可时不收入发行包。
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 公开前确认
+      options:
+        - label: 我确认有权公开本次提交的内容，已移除私人信息和未经授权的附件。
+          required: true

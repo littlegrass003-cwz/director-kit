@@ -1,0 +1,4 @@
+interface:
+  display_name: "director-auto-learning"
+  short_description: "整理本地剪辑参考链接，提炼有依据、可测试的知识库改进建议"
+  default_prompt: "使用 $director-auto-learning 整理这批参考，先说明本地保存位置，再去重并从能查看的素材中提炼待审核建议。"

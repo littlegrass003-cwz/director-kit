@@ -1,0 +1,9 @@
+{
+  "skill": "director-auto-editing",
+  "version": "1.0.0",
+  "rules": [
+    "direction.md",
+    "events.md",
+    "cover-portrait.md"
+  ]
+}
